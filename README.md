@@ -38,7 +38,7 @@
 
 這是玩家自製的非官方工具。透過畫面辨識取得資訊，讀取範圍受解析度、介面遮擋及遊戲版本影響，估值、戰報及結算可能不完整。遊玩紀錄和設定存於本機 `%LOCALAPPDATA%\HungerTrackerPrototype`。啟動時會向 GitHub 檢查版本，可從「檢查更新」旁的選單關閉。
 
-地圖與資料參考 [HUNGER Companion](https://hunger-companion.com/zh)，配方資料參考 [Wigbolt 的 HUNGER Buddy RC188](https://github.com/Wigbolt/HUNGER-Loot-Tracker/releases/tag/v1.0.0-rc.188)。
+地圖與資料參考 [HUNGER Companion](https://hunger-companion.com/zh)
 
 ## ♥ 贊助支持作者
 
