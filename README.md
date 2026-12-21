@@ -17,6 +17,10 @@
 
 希望大家都能滿載而歸，平安撤離。當然，被送回城堡也有專屬的結算圖
 
+老規矩
+<img width="1701" height="925" alt="6a52edc4616c0d2c6fc767b4a095cf2a" src="https://github.com/user-attachments/assets/781efe60-5a84-43f1-8fcc-8cd2cb84de56" />
+
+
 ## 下載與使用方式
 
 **[點我下載黑金手札 V1.0（Windows 10／11，64 位元）](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest/download/Blackgold-Journal-Windows.zip)**　·　[版本紀錄](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases)
