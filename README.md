@@ -2,7 +2,7 @@
 
 [![Windows ZIP 累積下載](https://img.shields.io/github/downloads/reload4k/HUNGER-Blackgold-Journal-Releases/Blackgold-Journal-Windows.zip?label=Windows%20ZIP%20%E7%B4%AF%E7%A9%8D%E4%B8%8B%E8%BC%89&color=d99b30&labelColor=402418&displayAssetName=false)](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest)
 
-# HUNGER — Blackgold Journal 黑金手札 征途紀錄器 V1.0
+# HUNGER — Blackgold Journal 黑金手札 征途紀錄器 V1.0｜含繁體中文化
 
 [巴哈姆特原文與問題回報](https://forum.gamer.com.tw/C.php?bsn=80822&snA=14#58)
 
@@ -105,7 +105,12 @@
 
 祝大家場場出金，夜夜滿倉！
 
+**中文化作者 reloaD**  
 *Made by reloaD*
+
+> 未經許可，請勿修改、轉換格式或轉載本中文化補丁，也請勿將其冒稱為自己的作品。
+>
+> Please do not modify, convert, or redistribute this translation patch without permission, or claim it as your own work.
 
 ## 部分使用畫面截圖
 
