@@ -1,4 +1,4 @@
-![黑金手札](banner.png)
+![黑金手札](banner.gif)
 
 [![Windows ZIP 累積下載](https://img.shields.io/github/downloads/reload4k/HUNGER-Blackgold-Journal-Releases/Blackgold-Journal-Windows.zip?label=Windows%20ZIP%20%E7%B4%AF%E7%A9%8D%E4%B8%8B%E8%BC%89&color=d99b30&labelColor=402418&displayAssetName=false)](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest)
 
