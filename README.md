@@ -4,7 +4,7 @@
 
 # HUNGER — Blackgold Journal 黑金手札 征途紀錄器 V1.0｜含繁體中文化
 
-[巴哈姆特原文與問題回報](https://forum.gamer.com.tw/C.php?bsn=80822&snA=14#58)
+**[下載最新版黑金手札（含繁體中文化）](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest)**　·　[巴哈姆特原文與問題回報](https://forum.gamer.com.tw/C.php?bsn=80822&snA=14#58)
 
 ## 前言
 
@@ -23,13 +23,23 @@
 <img width="1701" height="925" alt="6a52edc4616c0d2c6fc767b4a095cf2a" src="https://github.com/user-attachments/assets/781efe60-5a84-43f1-8fcc-8cd2cb84de56" />
 
 
+> **12/23 更新提醒｜左側找不到「繁體中文化」？**
+>
+> 繁體中文化從 V1.0 第 2 版開始整合。請先點手札下方的「檢查更新」，依提示完成更新即可，不用另外下載中文化。
+>
+> **如果更新失敗，或顯示沒有更新卻仍看不到分頁**，請關閉手札，下載最新版完整 ZIP，解壓縮到新資料夾，從新資料夾裡的 `HUNGER-Tracker.cmd` 啟動。舊資料夾先保留，避免遺失紀錄。
+
 ## 下載與使用方式
 
-**[點我下載黑金手札 V1.0（Windows 10／11，64 位元）](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest/download/Blackgold-Journal-Windows.zip)**　·　[版本紀錄](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases)
+**[直接下載最新版完整 ZIP（Windows 10／11，64 位元）](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest/download/Blackgold-Journal-Windows.zip)**　·　[最新版下載頁](https://github.com/reload4k/HUNGER-Blackgold-Journal-Releases/releases/latest)
 
-① 下載 Blackgold-Journal-Windows.zip，整包解壓縮到電腦上可寫入的資料夾。  
+① 在最新版下載頁的 Assets 選擇 **Blackgold-Journal-Windows.zip**（略過 patch、update.json 和 Source code），整包解壓縮到電腦上可寫入的資料夾。  
 ② 點兩下 HUNGER-Tracker.cmd 啟動手札，已附 Python，不用另外安裝。  
-③ 開啟遊戲，建議使用無邊框全螢幕。回到城堡打開倉庫，再到手札的「資產盤點」點「自動掃描倉庫」。
+③ 想使用繁體中文的朋友，請先依下方步驟安裝中文化，再開啟遊戲。
+
+**倉庫掃描沒反應？**
+
+如果手札下方顯示「等待 HUNGER 啟動」，代表手札還沒偵測到遊戲。建議使用無邊框全螢幕，選好角色登入後，確認手札有顯示角色 ID、頭像和等級。回到城堡打開倉庫，在手札的「資產盤點」點「自動掃描倉庫」，接著切回遊戲畫面。
 
 ## 🌏 繁體中文化整合(重大資訊)
 
@@ -41,7 +51,9 @@
 
 1. 開啟黑金手札，選擇「繁體中文化」分頁。
 2. 手札會自動偵測遊戲安裝位置、Steam 版本及中文化安裝狀態。
-3. 點選「安裝」或「更新」即可完成。
+3. 完全關閉遊戲後，點選「安裝」或「更新」。確認顯示「已安裝」後，再重新開啟遊戲。
+
+**安裝後還是英文？** 麻煩到[巴哈原文](https://forum.gamer.com.tw/C.php?bsn=80822&snA=14#58)附上「繁體中文化」分頁截圖，請保留 Steam Build 和安裝狀態，方便我幫你確認。
 
 ### 功能說明
 
